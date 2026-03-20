@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanity Fair - Optimised Demo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 32px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    VANITY FAIR (Optimised Demo)
+</header>
+
+<section class="hero">
+    <!-- Optimised image (use WebP if possible) -->
+    <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=1200" loading="eager">
+    <h1>Modern Culture & Stories</h1>
+</section>
+
+<section class="container">
+
+    <!-- Lazy-loaded images -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1521336575822-6da63fb45455?w=600" loading="lazy">
+        <h3>Celebrity Interview</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae?w=600" loading="lazy">
+        <h3>Film Industry Insights</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=600" loading="lazy">
+        <h3>Politics & Culture</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=600" loading="lazy">
+        <h3>Fashion Trends</h3>
+    </div>
+
+</section>
+
+<footer>
+    Optimised for Low Bandwidth & Reduced Latency
+</footer>
+
+</body>
+</html>
